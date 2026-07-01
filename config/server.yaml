@@ -1,0 +1,12 @@
+# MCP AzureLand Server Configuration
+# ====================================
+
+# Absolute or relative path to AzurLaneAutoScript project root.
+# Relative paths are resolved against the mcp-azureland project root.
+alas_path: "../AzurLaneAutoScript"
+
+# Logging level: DEBUG, INFO, WARNING, ERROR
+log_level: "INFO"
+
+# Server name shown in MCP client
+server_name: "mcp-azureland"

@@ -1,0 +1,20 @@
+[build-system]
+requires = ["setuptools>=68.0"]
+build-backend = "setuptools.backends._legacy:_Backend"
+
+[project]
+name = "mcp-azureland"
+version = "0.1.0"
+description = "MCP server for managing AzurLaneAutoScript and other game automation scripts"
+license = {text = "MIT"}
+requires-python = ">=3.10"
+dependencies = [
+    "mcp>=1.0.0",
+    "pyyaml>=6.0",
+]
+
+[project.scripts]
+mcp-azureland = "mcp_azureland.server:main"
+
+[tool.setuptools.packages.find]
+where = ["src"]
